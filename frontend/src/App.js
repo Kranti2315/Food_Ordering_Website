@@ -19,6 +19,7 @@ import About from './pages/About.js';
 import Feedback from './pages/Feedback.js';
 import Feed from './pages/Feed.js';
 import Contact from './pages/Contact.js';
+import Charts from './pages/Charts.js';
 
 function App() {
   return (
@@ -43,7 +44,7 @@ function App() {
           <Route path='feedback' element={<Feedback />}></Route>
           <Route path='feed' element={<Feed />}></Route>
           <Route path='contact' element={<Contact />}></Route>
-
+          <Route path='charts' element={<Charts />}></Route>
 
 
 

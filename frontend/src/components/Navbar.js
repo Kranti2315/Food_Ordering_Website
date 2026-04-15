@@ -160,6 +160,9 @@ export default function Navbar() {
                                     <li className="nav-item">
                                         <Link className="nav-link text-white" to="/vieworder">View Orders</Link>
                                     </li>
+                                     <li className="nav-item">
+                                        <Link className="nav-link text-white" to="/charts">Reports</Link>
+                                    </li>
                                 </ul>
                                 <ul className="navbar-nav ms-auto mb-2 mb-lg-0">
                                     <li className="nav-item">
